@@ -4,6 +4,8 @@
 
 从 [index.html](./index.html) 进入，用 H、U、G 切换三个互动模式。
 
+[打开 HUG](https://1111ww2.github.io/hug-sound-visualizer/)
+
 ## 版本记录
 
 点击提交编号查看这一版的完整文件。日期按北京时间显示。
